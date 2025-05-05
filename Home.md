@@ -6,13 +6,13 @@ Welcome to the central documentation hub for the **Informatics 3 Project Server*
 
 ## 🔗 Quick Navigation
 
-- [🛠️ Installation Guide](wiki_installation.md)
-- [💡 Usage Guide](wiki_usage.md)
-- [📡 API Documentation](wiki_api.md)
-- [🗄️ Database Schema](wiki_database.md)
-- [🔐 Authentication](wiki_authentication.md)
-- [❓ Frequently Asked Questions](wiki_faq.md)
-- [🤝 Contributing Guide](wiki_contributing.md)
+- [Installation Guide](#installation-guide)
+- [Usage Guide](#usage-guide)
+- [API Documentation](#api-documentation)
+- [Database Schema](#database-schema)
+- [Authentication](#authentication)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Contributing Guide](#contributing-guide)
 
 ---
 
